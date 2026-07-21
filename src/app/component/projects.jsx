@@ -45,6 +45,14 @@ const portfolio = [
     link: "https://www.talaudkab.go.id/",
     screenshot: "/img/sibalita.png",
   },
+  {
+    year: 2026,
+    title: "Talaku Ojek Online",
+    description:
+      "Platform layanan transportasi online dan informasi yang dirancang khusus untuk mempermudah mobilitas masyarakat di wilayah Kepulauan Talaud. Developed by PO Smart Solution Computer.",
+    link: "https://talaku.cloud", // Silakan ganti dengan tautan Play Store atau website resmi Talaku jika sudah tersedia
+    screenshot: "/img/talaku.jpg",
+  },
 ];
 
 export default function Projects() {
@@ -52,7 +60,7 @@ export default function Projects() {
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
       {portfolio.map((item, idx) => (
         <div key={idx} className="project-card">
-          <div className="relative overflow-hidden" style={{ height: 180 }}>
+          <div className="relative overflow-hid=den" style={{ height: 180 }}>
             <Image
               src={item.screenshot}
               alt={item.title}
